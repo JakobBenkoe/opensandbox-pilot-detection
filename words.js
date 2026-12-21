@@ -1,3 +1,4 @@
 export function words(title) {
-  return title.trim().split(/\s+/);
+  const trimmedTitle = title.trim();
+  return trimmedTitle === '' ? [] : trimmedTitle.split(/\s+/);
 }
